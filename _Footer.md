@@ -1,1 +1,1 @@
-[Qiita](http://qiita.com "Qiita")
+## [01.initial-setup](https://github.com/g6-tech/Zabbix/wiki/01.initial-setup "01.initial-setup")
